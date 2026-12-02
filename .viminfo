@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1796187961,,"wq"
+|2,0,1796188069,,"wq"
 :wq!
 |2,0,1796186019,,"wq!"
 :q
@@ -46,34 +46,42 @@
 |3,1,36,0,1,0,1796185619,"g"
 
 # File marks:
-'0  1  19  ~/newBranch.md
-|4,48,1,19,1796187961,"~/newBranch.md"
-'1  1  0  ~/remote.md
-|4,49,1,0,1796187951,"~/remote.md"
-'2  1  20  ~/practice.txt
-|4,50,1,20,1796186411,"~/practice.txt"
-'3  1  9  ~/practice.txt
-|4,51,1,9,1796186378,"~/practice.txt"
-'4  1  17  ~/abc.txt
-|4,52,1,17,1796186019,"~/abc.txt"
-'5  1  0  ~/abc.txt
-|4,53,1,0,1796185988,"~/abc.txt"
-'6  1  24  ~/branch1.txt
-|4,54,1,24,1796185622,"~/branch1.txt"
-'7  1  16  ~/branch1.txt
-|4,55,1,16,1796185592,"~/branch1.txt"
-'8  3  0  ~/1202.md
-|4,56,3,0,1796185267,"~/1202.md"
-'9  1  51  ~/work/prac.md
-|4,57,1,51,1794975702,"~/work/prac.md"
+'0  1  14  ~/newBranch124214.md
+|4,48,1,14,1796188069,"~/newBranch124214.md"
+'1  1  19  ~/newBranch.md
+|4,49,1,19,1796187961,"~/newBranch.md"
+'2  1  0  ~/remote.md
+|4,50,1,0,1796187951,"~/remote.md"
+'3  1  20  ~/practice.txt
+|4,51,1,20,1796186411,"~/practice.txt"
+'4  1  9  ~/practice.txt
+|4,52,1,9,1796186378,"~/practice.txt"
+'5  1  17  ~/abc.txt
+|4,53,1,17,1796186019,"~/abc.txt"
+'6  1  0  ~/abc.txt
+|4,54,1,0,1796185988,"~/abc.txt"
+'7  1  24  ~/branch1.txt
+|4,55,1,24,1796185622,"~/branch1.txt"
+'8  1  16  ~/branch1.txt
+|4,56,1,16,1796185592,"~/branch1.txt"
+'9  3  0  ~/1202.md
+|4,57,3,0,1796185267,"~/1202.md"
 
 # Jumplist (newest first):
+-'  1  14  ~/newBranch124214.md
+|4,39,1,14,1796188069,"~/newBranch124214.md"
+-'  1  19  ~/newBranch.md
+|4,39,1,19,1796187961,"~/newBranch.md"
 -'  1  19  ~/newBranch.md
 |4,39,1,19,1796187961,"~/newBranch.md"
 -'  1  0  ~/remote.md
 |4,39,1,0,1796187951,"~/remote.md"
 -'  1  0  ~/remote.md
 |4,39,1,0,1796187951,"~/remote.md"
+-'  1  0  ~/remote.md
+|4,39,1,0,1796187951,"~/remote.md"
+-'  1  0  ~/remote.md
+|4,39,1,0,1796187951,"~/remote.md"
 -'  1  20  ~/practice.txt
 |4,39,1,20,1796186411,"~/practice.txt"
 -'  1  20  ~/practice.txt
@@ -82,6 +90,22 @@
 |4,39,1,20,1796186411,"~/practice.txt"
 -'  1  20  ~/practice.txt
 |4,39,1,20,1796186411,"~/practice.txt"
+-'  1  20  ~/practice.txt
+|4,39,1,20,1796186411,"~/practice.txt"
+-'  1  20  ~/practice.txt
+|4,39,1,20,1796186411,"~/practice.txt"
+-'  1  20  ~/practice.txt
+|4,39,1,20,1796186411,"~/practice.txt"
+-'  1  20  ~/practice.txt
+|4,39,1,20,1796186411,"~/practice.txt"
+-'  1  9  ~/practice.txt
+|4,39,1,9,1796186378,"~/practice.txt"
+-'  1  9  ~/practice.txt
+|4,39,1,9,1796186378,"~/practice.txt"
+-'  1  9  ~/practice.txt
+|4,39,1,9,1796186378,"~/practice.txt"
+-'  1  9  ~/practice.txt
+|4,39,1,9,1796186378,"~/practice.txt"
 -'  1  9  ~/practice.txt
 |4,39,1,9,1796186378,"~/practice.txt"
 -'  1  9  ~/practice.txt
@@ -122,6 +146,38 @@
 |4,39,1,17,1796186019,"~/abc.txt"
 -'  1  17  ~/abc.txt
 |4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
+-'  1  17  ~/abc.txt
+|4,39,1,17,1796186019,"~/abc.txt"
 -'  1  0  ~/abc.txt
 |4,39,1,0,1796185988,"~/abc.txt"
 -'  1  0  ~/abc.txt
@@ -154,94 +210,38 @@
 |4,39,1,0,1796185988,"~/abc.txt"
 -'  1  0  ~/abc.txt
 |4,39,1,0,1796185988,"~/abc.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
--'  1  24  ~/branch1.txt
-|4,39,1,24,1796185622,"~/branch1.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
+-'  1  0  ~/abc.txt
+|4,39,1,0,1796185988,"~/abc.txt"
 -'  1  24  ~/branch1.txt
 |4,39,1,24,1796185622,"~/branch1.txt"
 -'  1  24  ~/branch1.txt
@@ -270,6 +270,13 @@
 |4,39,1,24,1796185622,"~/branch1.txt"
 
 # History of marks within files (newest to oldest):
+
+> ~/newBranch124214.md
+	*	1796188068	0
+	"	1	14
+	^	1	15
+	.	1	14
+	+	1	14
 
 > ~/newBranch.md
 	*	1796187960	0
