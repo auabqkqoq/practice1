@@ -448,3 +448,73 @@ git commit
 cit log
 git log
 git rev-parse HEAD
+git --version]
+git --version
+git branch
+cl
+clear
+git branch
+git branch feature/1
+ls
+git init
+git add .
+git status
+git commit
+git push
+git push .
+git status
+clear
+git branch
+git branch feature/1
+git branch
+git log
+clear
+git branch feature/1
+clear
+git checkout
+git checkout main
+git status
+git log
+git checkout feature/1 
+t branch -D feature/1
+git branch -D feature/1 
+git add .
+git commit
+git status
+git commit .
+git push
+git status
+git commit -m "asd"
+git status
+git log
+git brnach -D feature/1
+git branch -D feature/1 
+git worktree
+git worktree remove /home/s
+git branch -d feature/1
+git worktree list
+git branch main
+git worktree list
+ls
+ls -al
+cd ..
+ls 
+ls -al
+cd s
+ls -al
+ls
+git
+clear
+git branch newBranch1
+git branch
+git checkout newBranch1 
+git branch -d newBranch1 
+git checkout main
+git branch -d newBranch1 
+clear
+git branch
+git branch -d feature/1 
+git branch -d master 
+clear
+git branch newBranch
+git log
